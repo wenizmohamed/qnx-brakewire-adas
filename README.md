@@ -4,8 +4,10 @@
 
 Built for **QNX Global Hackathon 2026 — Automotive & Mobility** | License: **MIT** | Zero Runtime Dependencies
 
-- **Live Workbench:** `https://qnx-brakewire-adas.vercel.app`
-- **Repository:** `https://github.com/wenizmohamed/qnx-brakewire-adas`
+- **Live Workbench:** https://qnx-brakewire-adas.vercel.app/
+- **1080p Demo Walkthrough (~2 min):** https://youtu.be/Ou-Ah5kE7jY
+- **Source Repository (MIT):** https://github.com/wenizmohamed/qnx-brakewire-adas
+- **QNX Platform / Target / Toolchain:** QNX Neutrino RTOS 8.0 (QNX SDP 8.0 / `procnto-smp-instr`), x86_64 QEMU & ARM64 (`aarch64le`), `qcc -Vgcc_ntox86_64`, `mkifs`, and CMake (`target-qnx8/qnx8-toolchain.cmake`)
 
 ---
 
@@ -56,7 +58,7 @@ node cli/brakewire-cli.mjs --scenario canfd-spoof --format json
 
 ## QNX Neutrino 8.0 Target Build & QEMU SMP Boot
 
-See [`target-qnx8/README.md`](target-qnx8/README.md) for full QNX SDP 8.0 instructions:
+See [`target-qnx8/README.md`](target-qnx8/README.md) for full QNX SDP 8.0 (`qcc -Vgcc_ntox86_64`, `mkifs`, and `CMake`) instructions:
 
 ```bash
 source ~/qnx800/qnxsdp-env.sh
